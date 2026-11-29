@@ -1,0 +1,261 @@
+{
+  "sections": [
+    {
+      "title": "Principal Investigator",
+      "layout": "grid",
+      "members": [
+        {
+          "name": "Konstantinos Kallas",
+          "role": "Assistant Professor",
+          "photo": "images/people/konstantinos-kallas.webp",
+          "link_label": "website",
+          "link_url": "https://angelhof.github.io"
+        }
+      ]
+    },
+    {
+      "title": "PhD Students",
+      "layout": "grid",
+      "footnote": "* Co-advised by [Sam Kumar](https://www.samkumar.org/)",
+      "members": [
+        {
+          "name": "Eric Zitong Zhou",
+          "role": "PhD Student",
+          "photo": "images/people/eric-zitong-zhou.webp",
+          "link_label": "website",
+          "link_url": "https://zitongzhoueric.github.io/"
+        },
+        {
+          "name": "Hajin Yun",
+          "role": "PhD Student",
+          "photo": "images/people/hajin-yun.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/hajin-yun-225a44227/"
+        },
+        {
+          "name": "Mica Horton",
+          "role": "PhD Student",
+          "photo": "images/people/mica-horton.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/mica-horton"
+        },
+        {
+          "name": "Teng (Sebastian) Jiang",
+          "role": "PhD Student",
+          "photo": "images/people/teng-jiang.webp",
+          "link_label": "website",
+          "link_url": "https://tengjiang.github.io/",
+          "mark": "*"
+        }
+      ]
+    },
+    {
+      "title": "Masters Students",
+      "layout": "grid",
+      "members": []
+    },
+    {
+      "title": "Undergraduate Students",
+      "layout": "grid",
+      "members": [
+        {
+          "name": "Ashutosh Sundresh",
+          "role": "Undergraduate",
+          "photo": "images/people/ashutosh-sundresh.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/asund/"
+        },
+        {
+          "name": "Bolun Thompson",
+          "role": "Undergraduate",
+          "photo": "images/people/bolun-thompson.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/bolunthompson"
+        },
+        {
+          "name": "Daniel Zhou",
+          "role": "Undergraduate",
+          "photo": "images/people/daniel-zhou.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/d-zhou/"
+        },
+        {
+          "name": "Divik Chotani",
+          "role": "Undergraduate",
+          "photo": "images/people/divik-chotani.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/divik-chotani-8b3585242/"
+        },
+        {
+          "name": "Eric Ziyang Zhou",
+          "role": "Undergraduate",
+          "photo": "images/people/eric-ziyang-zhou.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/ericzz/"
+        },
+        {
+          "name": "Gavin Sonntag",
+          "role": "Undergraduate",
+          "photo": "images/people/gavin-sonntag-2.webp",
+          "link_label": "website",
+          "link_url": "https://gavinsonntag.com/"
+        },
+        {
+          "name": "Jayden Truong",
+          "role": "Undergraduate",
+          "photo": "images/people/jayden-truong.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/jayden-truong/"
+        },
+        {
+          "name": "Mahesh Karthikeyan",
+          "role": "Undergraduate",
+          "photo": "images/people/mahesh-karthikeyan.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/mnkarthikeyan/"
+        }
+      ]
+    },
+    {
+      "title": "Affiliate Members",
+      "layout": "list",
+      "members": [
+        {
+          "name": "Robert Stanley",
+          "role": "UCLA, PhD, advised by Sam Kumar",
+          "link_label": "website",
+          "link_url": "https://rssta.github.io/"
+        },
+        {
+          "name": "Tianyu (Ezri) Zhu",
+          "role": "Stevens, BSc",
+          "link_label": "website",
+          "link_url": "https://ericz.me/"
+        },
+        {
+          "name": "Mohammad Broughani",
+          "role": "Sharif University of Technology, Iran, BSc",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/mohammad-broughani-472837214/"
+        }
+      ]
+    },
+    {
+      "title": "Alumni and Past Advisees",
+      "layout": "list",
+      "members": [
+        {
+          "name": "Kalon Kelley",
+          "role": "Masters",
+          "then": "UPenn, PhD",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/kalonlucaskelley"
+        },
+        {
+          "name": "Victor Canard-Duchene",
+          "role": "Masters (visiting from ETH Zurich)",
+          "then": "AWS",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/victor-c-077773216/"
+        },
+        {
+          "name": "Stephen Mell",
+          "role": "UPenn, PhD",
+          "then": "CMU, Postdoc",
+          "link_label": "website",
+          "link_url": "https://mell.ac/"
+        },
+        {
+          "name": "Jiali Xing",
+          "role": "UPenn, PhD",
+          "then": "Google",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/jiali-xing-bb7595172/"
+        },
+        {
+          "name": "Jason Liu",
+          "role": "Undergraduate",
+          "then": "OpenAI",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/guojasonliu/"
+        },
+        {
+          "name": "Darren Zhang",
+          "role": "Undergraduate",
+          "then": "Atlassian",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/darren2hang/"
+        },
+        {
+          "name": "George Zhou",
+          "role": "Undergraduate",
+          "then": "Optiver",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/georgezyst/"
+        },
+        {
+          "name": "Bimal Raj Gyawali",
+          "role": "Pokhara University, Nepal, BSc",
+          "then": "UCSD, PhD",
+          "link_label": "website",
+          "link_url": "https://bimalrajgyawali.github.io/"
+        },
+        {
+          "name": "Nikos Pagonas",
+          "role": "NTUA, BSc",
+          "then": "Columbia, PhD",
+          "link_label": "website",
+          "link_url": "https://nikpag.github.io/"
+        },
+        {
+          "name": "Giorgos Liargovas",
+          "role": "AUEB, BSc",
+          "then": "Columbia, PhD",
+          "link_label": "website",
+          "link_url": "https://gliargovas.github.io/"
+        },
+        {
+          "name": "Spyros Pavlatos",
+          "role": "UPenn, PhD",
+          "link_label": "website",
+          "link_url": "https://spyrospav.github.io/"
+        },
+        {
+          "name": "Akis Giannoukos",
+          "role": "UPenn, PhD"
+        },
+        {
+          "name": "Mayank Keoliya",
+          "role": "UPenn, PhD",
+          "link_label": "website",
+          "link_url": "https://www.engineering.upenn.edu/~mkeoliya/"
+        },
+        {
+          "name": "Dimitra Leventi",
+          "role": "NTUA, BSc"
+        },
+        {
+          "name": "Tammam Mustafa",
+          "role": "MIT, BSc",
+          "then": "Google",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/tammam-mustafa-884b22137/"
+        },
+        {
+          "name": "Achilles Benetopoulos",
+          "role": "NTUA, BSc",
+          "then": "UCSC, PhD",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/achilles-benetopoulos/"
+        },
+        {
+          "name": "Lazar Cvetkovic",
+          "role": "University of Belgrade, BSc",
+          "then": "ETH, PhD",
+          "link_label": "website",
+          "link_url": "https://cvetkovic.github.io/"
+        }
+      ]
+    }
+  ]
+}

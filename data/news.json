@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2026-10",
+    "text": "Konstantinos receives the [2026 Google ML and Systems Junior Faculty Award](https://www.cs.ucla.edu/ucla-cs-professor-konstantinos-kallas-receives-2026-google-ml-and-systems-junior-faculty-award/)."
+  },
+  {
+    "date": "2026-09",
+    "text": "[Hajin](https://www.linkedin.com/in/hajin-yun-225a44227/) and [Mica](https://www.linkedin.com/in/mica-horton) join the lab as PhD students."
+  },
+  {
+    "date": "2026-09",
+    "text": "Best Paper Award at SOSP 2026 for [Ahead-of-Time Analysis of Shell Program Effects](https://doi.org/10.1145/3830418.3843861)."
+  },
+  {
+    "date": "2026-07",
+    "text": "Best Paper and Distinguished Artifact Award at OSDI 2026 for [Try](https://www.usenix.org/conference/osdi26/presentation/lamprou)."
+  },
+  {
+    "date": "2026-07",
+    "text": "[hS](https://www.usenix.org/conference/osdi26/presentation/liargkovas) presented at OSDI 2026."
+  },
+  {
+    "date": "2026-05",
+    "text": "[Fractal](https://www.usenix.org/conference/nsdi26/presentation/huang) presented at NSDI 2026."
+  },
+  {
+    "date": "2026-01",
+    "text": "Tutorial at POPL 2026 on analyzing shell scripts."
+  },
+  {
+    "date": "2025-10",
+    "text": "[Opportunistically Parallel Lambda Calculus](https://doi.org/10.1145/3763143) presented at OOPSLA 2025."
+  },
+  {
+    "date": "2025-09",
+    "text": "[Sebastian](https://tengjiang.github.io/) joins the lab as a PhD student, co-advised with [Sam Kumar](https://www.samkumar.org/)."
+  },
+  {
+    "date": "2025-07",
+    "text": "Best Paper Award at USENIX ATC 2025 for [Koala](https://angelhof.github.io/files/papers/koala-2025-atc.pdf)."
+  },
+  {
+    "date": "2025-05",
+    "text": "[Static analysis for Unix shell programs](https://dl.acm.org/doi/10.1145/3713082.3730395) presented at HotOS 2025."
+  },
+  {
+    "date": "2025-04",
+    "text": "[Rajomon](https://angelhof.github.io/files/papers/rajomon-2025-nsdi.pdf) presented at NSDI 2025."
+  },
+  {
+    "date": "2023-09",
+    "text": "[Eric](https://zitongzhoueric.github.io/) joins the lab as a PhD student."
+  }
+]
