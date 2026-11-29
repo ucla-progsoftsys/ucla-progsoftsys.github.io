@@ -1,6 +1,6 @@
 # Programmable Software Systems Lab website
 
-A plain static site. All content lives in `data/`, so you normally only edit those files.
+A static site. Content lives in `data/` so you usually edit these files (unless you are trying to change the layout or something structural!)
 
 | File | What it controls |
 | --- | --- |
@@ -9,11 +9,11 @@ A plain static site. All content lives in `data/`, so you normally only edit tho
 | `data/site.json` | Lab name, intro paragraph, footer links |
 | `images/people/` | Headshots |
 
-**Preview locally:** run `npx serve .` and open the address it prints. If a data file has a typo (usually a comma or quote), the page shows a red box saying where.
+**Preview locally:** run `npx serve .`
 
 ## Add or update a person
 
-Copy an existing entry in `data/people.json` into the right section:
+Copy an existing entry in `data/people.json` into the section:
 
 ```json
 {
@@ -33,11 +33,11 @@ Copy an existing entry in `data/people.json` into the right section:
 
 Add a square 400×400 **WebP** to `images/people/` (convert at https://squoosh.app) and point `photo` at it. A GitHub avatar URL like `https://github.com/USERNAME.png` also works.
 
-When replacing a photo, use a **new file name** (e.g. `your-name-2.webp`), or browsers will keep showing the old one.
+When replacing a photo, use a new file name (e.g. `your-name-2.webp`) as otherwise browsers will cache the old file.
 
 ## Add news
 
-Add an entry to `data/news.json`. Order doesn't matter; it's sorted by date.
+Add an entry to `data/news.json`. The order is sorted by date, regardless of position in the file.
 
 ```json
 { "date": "2026-09", "text": "Welcome to **Jane Doe**, who joins as a PhD student!" }
