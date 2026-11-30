@@ -1,6 +1,6 @@
 /*
- * Renders the lab site from the JSON files in /data, plus the papers .bib file
- * that data/site.json points to (Konstantinos's, on his site).
+ * Renders the lab site from the files in /data (JSON files plus the papers .bib
+ * file that data/site.json points to).
  * You should never need to edit this file to add people, news, or papers:
  * edit the data files instead (see README.md).
  */

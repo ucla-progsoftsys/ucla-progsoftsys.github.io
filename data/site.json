@@ -3,7 +3,7 @@
   "affiliation": "Computer Science Department, UCLA",
   "affiliation_url": "https://www.cs.ucla.edu/",
   "github": "https://github.com/ucla-progsoftsys",
-  "publications_bib": "https://angelhof.github.io/files/papers.bib",
+  "publications_bib": "data/papers.bib",
   "intro": [
     "The goal of our research is **to enable the development of high-performance applications with robust correctness guarantees**. We achieve this by building practical programmable software systems that target realistic workloads in widely-used environments. Our systems are built on solid foundations using techniques drawn from the programming languages, compilers, and formal methods literature."
   ]

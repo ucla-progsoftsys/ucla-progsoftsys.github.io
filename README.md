@@ -6,6 +6,7 @@ A static site. Content lives in `data/` so you usually edit these files (unless 
 | --- | --- |
 | `data/people.json` | People and alumni |
 | `data/news.json` | News on the home page |
+| `data/papers.bib` | Publications |
 | `data/site.json` | Lab name, intro paragraph, footer links |
 | `images/people/` | Headshots |
 
@@ -47,4 +48,4 @@ Add an entry to `data/news.json`. The order is sorted by date, regardless of pos
 
 ## Add a paper
 
-Papers come from Konstantinos's bib file (https://angelhof.github.io/files/papers.bib). Add the paper there and it appears here automatically. Each entry needs `title` and `year`. Optional fields: `url`, `file` (pdf), `github` (`owner/repo`), `award`, and `note = {cv-only}` to hide an entry.
+Add a BibTeX entry to `data/papers.bib`. Each entry needs `title` and `year`. Optional fields: `url`, `file` (pdf), `github` (`owner/repo`), `talk`, `video`, `award`, and `note = {cv-only}` to hide an entry.
