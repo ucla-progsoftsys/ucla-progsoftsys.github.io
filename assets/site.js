@@ -96,7 +96,7 @@
   // mentions "award"; set "trophy": true or false on an item to override.
   const isAwardNews = (n) => (typeof n.trophy === "boolean" ? n.trophy : /\baward\b/i.test(n.text || ""));
 
-  function renderHome(site, news) {
+  function renderHome(site, news, people) {
     $("intro").innerHTML =
       `<h1 class="home-title">${esc(site.name)} at UCLA</h1>` +
       (site.intro || []).map((p) => `<p>${md(p)}</p>`).join("");
@@ -116,6 +116,21 @@
         btn.hidden = true;
       };
     }
+
+    renderHomePeople(people);
+  }
+
+  function renderHomePeople(people) {
+    const root = $("home-people");
+    if (!root) return;
+    const currentSections = (people.sections || []).filter((s) => s.layout !== "list" && (s.members || []).length);
+    const members = currentSections.flatMap((s) => s.members || []);
+    const footnotes = currentSections.filter((s) => s.footnote).map((s) => `<p class="footnote">${md(s.footnote)}</p>`).join("");
+    root.innerHTML =
+      `<div class="people-grid">${members.map((p) => personCard(p, { showRole: true })).join("")}</div>` +
+      footnotes +
+      `<p class="people-more"><a href="/people">See all people, affiliate members, and alumni →</a></p>`;
+    revealPhotosTogether(root);
   }
 
   // ---------- people ----------
@@ -134,9 +149,13 @@
     return p.link_url ? link(p.link_url, esc(p.link_label || "website")) : "";
   }
 
-  function personCard(p) {
-    // No role line: the section heading (e.g. "PhD Students") already says it.
-    const info = [p.note ? md(p.note) : "", personLabel(p)].filter(Boolean).join("<br>");
+  function personCard(p, { showRole = false } = {}) {
+    // On the People page, the section heading (e.g. "PhD Students") already says the role.
+    const info = [
+      showRole && p.role ? esc(p.role) : "",
+      p.note ? md(p.note) : "",
+      personLabel(p),
+    ].filter(Boolean).join("<br>");
     return `
       <div class="person">
         ${link(p.link_url, photo(p), "photo-link")}
@@ -181,7 +200,7 @@
       if (!members.length) return "";
       const body = s.layout === "list"
         ? `<div class="alum-grid">${members.map(alumEntry).join("")}</div>`
-        : `<div class="people-grid">${members.map(personCard).join("")}</div>`;
+        : `<div class="people-grid">${members.map((p) => personCard(p)).join("")}</div>`;
       const foot = s.footnote ? `<p class="footnote">${md(s.footnote)}</p>` : "";
       return `<h2 class="section-header">${esc(s.title)}</h2>${body}${foot}`;
     }).join("");
@@ -436,7 +455,8 @@
       const site = await load("site");
       renderChrome(site);
       if (page === "home") {
-        renderHome(site, await load("news"));
+        const [news, people] = await Promise.all([load("news"), load("people")]);
+        renderHome(site, news, people);
       } else if (page === "people") {
         renderPeople(await load("people"));
       } else if (page === "publications") {
