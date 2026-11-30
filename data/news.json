@@ -42,7 +42,7 @@
   },
   {
     "date": "2025-07",
-    "text": "Best Paper Award at USENIX ATC 2025 for [Koala](https://angelhof.github.io/files/papers/koala-2025-atc.pdf)."
+    "text": "Best Paper Award at USENIX ATC 2025 for [Koala](https://www.usenix.org/conference/atc25/presentation/lamprou)."
   },
   {
     "date": "2025-05",
@@ -50,6 +50,6 @@
   },
   {
     "date": "2025-04",
-    "text": "[Rajomon](https://angelhof.github.io/files/papers/rajomon-2025-nsdi.pdf) presented at NSDI 2025."
+    "text": "[Rajomon](https://www.usenix.org/conference/nsdi25/presentation/xing) presented at NSDI 2025."
   }
 ]
