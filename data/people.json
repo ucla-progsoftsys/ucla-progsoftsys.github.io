@@ -113,6 +113,13 @@
           "photo": "images/people/mahesh-karthikeyan.webp",
           "link_label": "linkedin",
           "link_url": "https://www.linkedin.com/in/mnkarthikeyan/"
+        },
+        {
+          "name": "Sanjana Rathore",
+          "role": "Undergraduate",
+          "photo": "images/people/sanjana-rathore.webp",
+          "link_label": "linkedin",
+          "link_url": "https://www.linkedin.com/in/sanjana-rathore/"
         }
       ]
     },
